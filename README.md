@@ -8,7 +8,7 @@ This project focuses on automatically identifying deceptive UX practices (dark p
 
 ## Project Goals
 
-- Detect whether a given UX text contains a **dark pattern**
+- Detect whether a given text contains a **dark pattern**
 - Classify detected dark patterns into specific categories
 - Analyze linguistic characteristics of deceptive UX copy
 - Evaluate classical machine learning models for text classification
