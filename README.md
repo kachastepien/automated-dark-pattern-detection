@@ -6,7 +6,7 @@ This project focuses on automatically identifying deceptive UX practices (dark p
 
 ---
 
-## 📌 Project Goals
+## Project Goals
 
 - Detect whether a given UX text contains a **dark pattern**
 - Classify detected dark patterns into specific categories
@@ -15,7 +15,7 @@ This project focuses on automatically identifying deceptive UX practices (dark p
 
 ---
 
-## 🧠 Scope
+## Scope
 
 The project addresses two classification tasks:
 
@@ -33,7 +33,7 @@ The project addresses two classification tasks:
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 - Source: Dark Patterns dataset (Mathur et al., 2019) + neutral UX texts
 - Total samples: **2,356**
@@ -67,7 +67,7 @@ Each sample includes:
 
 ---
 
-## 🏆 Results
+## Results
 
 ### Binary Classification
 - **Best model:** Logistic Regression
@@ -85,7 +85,7 @@ Each sample includes:
 
 ---
 
-## 🚀 Possible Extensions
+## Possible Extensions
 
 - Transformer-based models (BERT, RoBERTa)
 - Multimodal analysis (text + UI visuals)
@@ -94,19 +94,13 @@ Each sample includes:
 
 ---
 
-## ⚖️ Ethical Context
+## Ethical Context
 
 Dark patterns undermine user autonomy and informed consent.  
 This project aims to support **ethical UX design** and increase transparency in digital products.
 
 ---
 
-## 📄 License
-
-This project is released under the MIT License.
-
----
-
-## 👤 Author
+## Author
 
 Created as a UX + Data Science research project by Katarzyna Stępień, dataset from Kaggle: https://www.kaggle.com/datasets/krishuppal/dark-patterns/data
